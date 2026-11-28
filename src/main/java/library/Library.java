@@ -92,7 +92,19 @@ public class Library {
 
         throw new IllegalStateException("No active loan found");
     }
+    public List<Book> searchByTitle(String keyword) {
+        List<Book> result = new ArrayList<>();
+
+        for (Book book : books.values()) {
+            if (book.getTitle().toLowerCase()
+                    .contains(keyword.toLowerCase())) {
+                result.add(book);
+            }
+        }
+
+        return result;
+    }  
 }
 
 
-	
+
