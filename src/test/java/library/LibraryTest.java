@@ -71,6 +71,10 @@ class LibraryTest {
             library.lend("M-01", "C-999", DAY)
         );
     }
-    
+    @Test
+    void testLibraryCreation() {
+        Library library = new Library();
+        assertNotNull(library);
+    }   
 }
 
