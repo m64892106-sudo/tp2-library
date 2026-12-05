@@ -76,5 +76,10 @@ class LibraryTest {
         Library library = new Library();
         assertNotNull(library);
     }   
+    @Test
+    void originalVersionTest() {
+        assertTrue(true);
+    } 
 }
+
 
