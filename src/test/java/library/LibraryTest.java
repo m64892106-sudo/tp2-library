@@ -75,10 +75,21 @@ class LibraryTest {
     void testLibraryCreation() {
         Library library = new Library();
         assertNotNull(library);
-    }  
+@Test
+    void testLibraryCreation() {
+        Library library = new Library();
+        assertNotNull(library);
+    }
+
     @Test
     void secondVersionTest() {
         assertTrue(2 > 1);
     }
+
+    @Test
+    void originalVersionTest() {
+        assertTrue(true);
+    }
 }
+
 
